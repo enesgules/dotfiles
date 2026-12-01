@@ -1,0 +1,18 @@
+# Login shell setup: PATH and environment. Agents run zsh too, so everything
+# they need to find goes here, not in zshrc.
+
+# Homebrew
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# pnpm
+export PNPM_HOME="$HOME/Library/pnpm"
+
+# Keep PATH unique. (N) drops a directory that doesn't exist on this machine.
+typeset -U path
+path=(
+  $PNPM_HOME(N)
+  $HOME/.local/bin(N)
+  $HOME/.opencode/bin(N)
+  $HOME/.antigravity/antigravity/bin(N)
+  $path
+)

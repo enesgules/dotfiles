@@ -1,0 +1,27 @@
+# Interactive shell setup. PATH and environment live in zprofile.
+
+# History
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=50000
+SAVEHIST=50000
+setopt share_history hist_ignore_dups hist_ignore_space
+
+# Completion, case-insensitive like fish
+autoload -Uz compinit && compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
+zstyle ':completion:*' menu select
+
+# Prompt: cwd and %. Show user@host only over SSH.
+if [[ -n $SSH_CONNECTION ]]; then
+  PROMPT='%n@%m %F{green}%~%f %# '
+else
+  PROMPT='%F{green}%~%f %# '
+fi
+
+# Fish-style autosuggestions and syntax highlighting (brew install zsh-autosuggestions zsh-syntax-highlighting).
+# Syntax highlighting must be sourced last.
+for plugin in zsh-autosuggestions zsh-syntax-highlighting; do
+  f="$HOMEBREW_PREFIX/share/$plugin/$plugin.zsh"
+  [[ -r $f ]] && source "$f"
+done
+unset plugin f

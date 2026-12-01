@@ -3,10 +3,11 @@
 set -e
 D="$(cd "$(dirname "$0")" && pwd)"
 GHOSTTY="$HOME/Library/Application Support/com.mitchellh.ghostty"
-mkdir -p ~/.config/fish "$GHOSTTY"
+mkdir -p "$GHOSTTY"
 
 ln -sfn "$D/ghostty/config" "$GHOSTTY/config"
-ln -sfn "$D/fish/config.fish" ~/.config/fish/config.fish
+ln -sfn "$D/zsh/zprofile" ~/.zprofile
+ln -sfn "$D/zsh/zshrc" ~/.zshrc
 
 # OBS replaces its files when it saves, which breaks symlinks, so copy. Existing config is kept.
 OBS="$HOME/Library/Application Support/obs-studio"

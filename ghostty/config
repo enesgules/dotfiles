@@ -44,9 +44,6 @@
 
 auto-update-channel = tip
 
-# Shell
-command = /opt/homebrew/bin/fish
-
 # Cursor
 cursor-style = bar
 cursor-style-blink = true
