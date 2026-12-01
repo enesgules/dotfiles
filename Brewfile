@@ -16,6 +16,8 @@ brew "gh"
 brew "node@24", link: true
 brew "oven-sh/bun/bun"
 brew "go"
+brew "pnpm"
+brew "rustup"
 
 # Containers and Kubernetes
 brew "colima"

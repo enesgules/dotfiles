@@ -11,6 +11,8 @@ export PNPM_HOME="$HOME/Library/pnpm"
 typeset -U path
 path=(
   $PNPM_HOME(N)
+  /opt/homebrew/opt/rustup/bin(N)
+  $HOME/.cargo/bin(N)
   $HOME/.local/bin(N)
   $HOME/.opencode/bin(N)
   $HOME/.antigravity/antigravity/bin(N)
