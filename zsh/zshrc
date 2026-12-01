@@ -18,7 +18,7 @@ else
   PROMPT='%F{green}%~%f %# '
 fi
 
-# Fish-style autosuggestions and syntax highlighting (brew install zsh-autosuggestions zsh-syntax-highlighting).
+# Fish-style autosuggestions and syntax highlighting (both in the Brewfile).
 # Syntax highlighting must be sourced last.
 for plugin in zsh-autosuggestions zsh-syntax-highlighting; do
   f="$HOMEBREW_PREFIX/share/$plugin/$plugin.zsh"
