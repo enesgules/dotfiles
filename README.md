@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/cover.png" alt="dotfiles" width="100%"></p>
+
 # dotfiles
 
 Mac setup: Homebrew packages, zsh config, and OBS recording setup. Agent rules and skills are in [stack](https://github.com/enesgules/stack).
